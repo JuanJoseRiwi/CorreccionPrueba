@@ -1,0 +1,58 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+.header{
+    background: #ffffff;
+}
+
+.logo img{
+    height: 24px;
+    
+}
+
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.menu { 
+    
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    
+    
+}
+
+.menu a{
+    text-decoration: none;
+    color: #000;
+    font-weight: 500px;
+ 
+}
+
+.menu a:hover {
+    color: #388E3B;
+}
+
+.nav-login {
+    display: flex; 
+    gap: 1rem; 
+}
+
+.btn-login{
+    height: 50px; 
+    width: 100px; 
+    border-radius: 30px; 
+    font-weight: 700; 
+    cursor: pointer; 
+    border: none; 
+    transition: all 0.3s; 
+    color: #388E3B;
+}
